@@ -44,3 +44,9 @@ git clone https://github.com/wen7726/chatpdf-rag-assistant.git
 cd chatpdf-rag-assistant
 pip install -r requirements.txt
 python -m streamlit run app.py
+
+## 📸 Demo
+
+![Demo 1](RAG1.png)
+![Demo 2](RAG2.png)
+![Demo 3](RAG3.png)
